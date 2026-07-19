@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+#root {
+  width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+@theme {
+  --color-bg-100: #f1f5f9;
+  --color-bg-200: #2563eb;
+}
